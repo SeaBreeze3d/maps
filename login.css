@@ -1,0 +1,161 @@
+/* ============================================================
+   SeaBreeze reference-style login
+   ============================================================ */
+
+#login-page {
+  width: 100vw;
+  height: 100dvh;
+  position: relative;
+  background: #021321;
+}
+
+.reference-bg {
+  display: none;
+}
+
+.reference-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+  background-image: url("../assets/homepage-reference.png?v=reference-4");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.reference-login-form {
+  position: absolute;
+  inset: 0;
+}
+
+.reference-input,
+.reference-eye,
+.reference-forgot,
+.reference-submit {
+  position: absolute;
+  z-index: 2;
+  font-family: var(--font-body);
+}
+
+.reference-input {
+  width: 20.6%;
+  height: 4.3%;
+  left: 74.55%;
+  border: 0;
+  border-radius: 7px;
+  outline: none;
+  background: rgba(7, 29, 47, 0.34);
+  color: #ffffff;
+  caret-color: #22c7ff;
+  font-size: clamp(13px, 0.92vw, 16px);
+  font-weight: 400;
+  line-height: normal;
+  padding: 0 1%;
+  backdrop-filter: blur(3px);
+}
+
+.reference-input::placeholder {
+  color: rgba(207, 224, 235, 0.55);
+}
+
+.reference-input:focus {
+  background: rgba(7, 29, 47, 0.5);
+  box-shadow: 0 0 0 2px rgba(37, 196, 255, 0.36);
+}
+
+.reference-email {
+  top: 55.0%;
+}
+
+.reference-password {
+  top: 63.65%;
+  padding-right: 3.2%;
+  letter-spacing: 0.08em;
+}
+
+.reference-eye {
+  left: 92.7%;
+  top: 65.0%;
+  width: 2.1%;
+  height: 2.7%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.58);
+  cursor: pointer;
+}
+
+.reference-eye:hover {
+  color: #fff;
+}
+
+.reference-forgot {
+  left: 74.5%;
+  top: 70.15%;
+  width: 8.6%;
+  height: 2.8%;
+  border: 0;
+  background: transparent;
+  color: transparent;
+  cursor: pointer;
+}
+
+.reference-forgot:focus-visible {
+  outline: 2px solid rgba(37, 196, 255, 0.65);
+  outline-offset: 2px;
+}
+
+.reference-submit {
+  left: 74.48%;
+  top: 74.0%;
+  width: 20.55%;
+  height: 5.55%;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: transparent;
+  cursor: pointer;
+}
+
+.reference-submit:hover,
+.reference-submit:focus-visible {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.22);
+}
+
+.reference-submit.loading .btn-text {
+  opacity: 0;
+}
+
+.reference-submit .btn-loader {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.reference-submit.loading .btn-loader {
+  display: flex;
+}
+
+.form-error {
+  position: absolute;
+  left: 74.5%;
+  top: 48.6%;
+  width: 20.6%;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: rgba(126, 29, 29, 0.76);
+  border: 1px solid rgba(255, 135, 135, 0.5);
+  color: #fff;
+  font-size: clamp(11px, 0.78vw, 13px);
+}
